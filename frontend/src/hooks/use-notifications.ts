@@ -1,0 +1,24 @@
+import {
+  useQuery,
+} from "@tanstack/react-query";
+
+import {
+  getNotifications,
+} from "@/services/notifications";
+
+export function useNotifications() {
+  return useQuery({
+    queryKey: [
+      "notifications",
+    ],
+
+    queryFn:
+      getNotifications,
+
+    refetchInterval:
+      30000,
+
+    staleTime:
+      10000,
+  });
+}
