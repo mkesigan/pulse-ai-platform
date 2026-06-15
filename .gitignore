@@ -51,3 +51,22 @@ htmlcov/
 # Misc
 *.swp
 *.bak
+
+
+# Docker
+docker-data/
+*.tar
+
+# Environment files
+backend/.env
+frontend/.env.local
+
+# Python cache
+__pycache__/
+
+# Node
+node_modules/
+.next/
+
+# VS Code
+.vscode/
